@@ -12,8 +12,8 @@ Kelas: T1-___ | Kelompok: ___
 | No. | Nama Lengkap Mahasiswa | NIM | Username GitHub |
 |---|---|---|---|
 | 1. | Cristian Lambok Marshel Rajagukguk | 263140707111077 | @cristianlambok |
-| 2. | Bagas Febriato | 263140707111078 | @&lt;username-bagas&gt; |
-
+| 2. | Bagas Febriato | 263140707111078 | @bagasvscode-svg |
+| 1. | Danial Rajwa Harris Pratama | 263140707111057 | @dharrispratama-TI |
 **Tautan Repository GitHub (Public):**
 https://github.com/cristianlambok/UAS-Pemrograman-Dasar
 
@@ -128,7 +128,8 @@ Flowchart pada Gambar 2.1 merepresentasikan alur eksekusi fungsi `mainMenu()` pa
 | Nama & NIM | Akun GitHub | Fitur / Bagian Kode yang Dikerjakan | Tautan Pull Request Utama |
 |---|---|---|---|
 | Cristian Lambok Marshel Rajagukguk<br>NIM: 263140707111077 | @cristianlambok | Setup repository, struktur data `MenuItem`, `mainMenu()`, fitur Create (`tambahMenu`), fitur Transaksi Kasir, & penyusunan laporan | *(Isi tautan PR setelah dibuat di GitHub)* |
-| Bagas Febriato<br>NIM: 263140707111078 | @&lt;username-bagas&gt; | Fitur Read (`tampilkanDataMenu`), Update (`ubahDataMenu`), Delete (`hapusDataMenu`), Search (`cariMenu`), Flowchart, & README | *(Isi tautan PR setelah dibuat di GitHub)* |
+| Bagas Febriato<br>NIM: 263140707111078 | @bagasvscode-svg  | Fitur Read (`tampilkanDataMenu`), Update (`ubahDataMenu`), Delete (`hapusDataMenu`), Search (`cariMenu`), Flowchart, & README | *(Isi tautan PR setelah dibuat di GitHub)* |
+| Danial Rajwa Harris Pratama<br>NIM: 263140707111057 | @dharrispratama-TI |  |
 
 ### 3.3 Screenshot Hasil Pengujian Program
 
