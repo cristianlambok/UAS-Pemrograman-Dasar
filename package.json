@@ -1,0 +1,26 @@
+{
+  "name": "uas-pemrograman-dasar-kasir-kantin",
+  "version": "1.0.0",
+  "description": "Aplikasi Console TypeScript Sistem Kasir Kantin - UAS Pemrograman Dasar Universitas Brawijaya",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/index.ts",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": [
+    "typescript",
+    "console",
+    "kasir",
+    "kantin",
+    "uas",
+    "pemrograman-dasar"
+  ],
+  "author": "Cristian Lambok Marshel Rajagukguk & Bagas Febriato",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
